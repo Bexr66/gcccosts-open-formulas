@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Bexr66/gcccosts-mcp",
+  "title": "GCCCosts — UAE & GCC Tax, Gratuity, RERA & E-Invoicing Calculators",
+  "description": "Deterministic UAE & GCC calculators (MOHRE Art. 51 Gratuity, Saudi EOSB, Qatar/Kuwait/Bahrain Indemnity, UAE 9% Corporate Tax, PINT-AE 2027 XML, Dubai RERA Rent Cap, Dubai Property ROI).",
+  "version": "1.2.0",
+  "websiteUrl": "https://gcccosts.com",
+  "repository": {
+    "url": "https://github.com/Bexr66/gcccosts-open-formulas",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gcccosts.com/mcp"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "source": "https://gcccosts.com",
+  "mcpEndpoint": "https://gcccosts.com/mcp",
+  "lastVerified": "2026-12-03",
+  "uae": {
+    "currency": "AED",
+    "usdPeg": 3.6725,
+    "gratuityLaw": "Federal Decree-Law No. 33 of 2021, Article 51",
+    "gratuityYears1To5DaysPerYear": 21,
+    "gratuityBeyond5YearsDaysPerYear": 30,
+    "gratuityMaxCapYearsOfTotalWage": 2,
+    "corporateTaxZeroBracketAed": 375000,
+    "corporateTaxStandardRatePct": 9,
+    "smallBusinessReliefRevenueCapAed": 3000000,
+    "qfzpDeMinimisPct": 5,
+    "qfzpDeMinimisHardCapAed": 5000000,
+    "vatStandardRatePct": 5,
+    "dubaiDldTransferFeePct": 4,
+    "dubaiReraDecree": "Decree No. 43 of 2013",
+    "dubaiReraNoticeDays": 90,
+    "pintAeMandatoryGoLiveLarge": "2027-01-01",
+    "pintAeMandatoryGoLiveSme": "2027-07-01"
+  },
+  "saudiArabia": {
+    "currency": "SAR",
+    "usdPeg": 3.75,
+    "eosbLaw": "Saudi Labor Law Articles 84 & 85",
+    "eosbYears1To5MonthsPerYear": 0.5,
+    "eosbBeyond5YearsMonthsPerYear": 1.0,
+    "vatStandardRatePct": 15,
+    "eInvoicingSystem": "ZATCA Fatoora Phase 2"
+  },
+  "qatar": {
+    "currency": "QAR",
+    "usdPeg": 3.64,
+    "gratuityLaw": "Qatar Labor Law No. 14 of 2004, Article 54",
+    "minWeeksPerYear": 3
+  },
+  "kuwait": {
+    "currency": "KWD",
+    "indemnityLaw": "Kuwait Private Sector Labor Law No. 6 of 2010, Articles 51 & 53",
+    "years1To5DaysPerYear": 15,
+    "beyond5YearsMonthsPerYear": 1.0,
+    "maxCapMonths": 18
+  },
+  "bahrain": {
+    "currency": "BHD",
+    "indemnityLaw": "Bahrain Labor Law No. 36 of 2012, Article 116",
+    "years1To3MonthsPerYear": 0.5,
+    "beyond3YearsMonthsPerYear": 1.0
+  }
+}
